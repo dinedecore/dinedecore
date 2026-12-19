@@ -1,14 +1,82 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dine Decore</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DineDecore | Crockery & Glassware</title>
+  <meta name="description" content="Premium crockery and glassware for elegant everyday dining.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Welcome to Dine Decore</h1>
-    <h2>Premium Crockery & Glassware</h2>
-    <p>Explore our beautiful product collection.</p>
+  <div class="announcement">Discover our new glassware collection <a href="products.html">Shop now</a></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="DineDecore home"><img src="images/logo.png" alt="DineDecore"></a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="products.html">Collections</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-enquire" href="contact.html">Enquire Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/banner.jpg" alt="Premium tableware arranged for dining">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">Elevate every table</p>
+        <h1>Make every meal<br>feel memorable.</h1>
+        <p>Thoughtfully designed crockery and glassware that brings beauty to everyday dining.</p>
+        <a class="btn btn-light" href="products.html">Explore collections</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">Our collections</p><h2>Beautifully made for every occasion</h2></div>
+          <a class="text-link" href="products.html">View all products <span>→</span></a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="products.html?category=dinner-sets"><img src="images/dinner-sets/classic-dinner-set.jpg" alt="Dinner sets"><div><h3>Dinner Sets</h3><span>Explore collection →</span></div></a>
+          <a class="category-card" href="products.html?category=glassware"><img src="images/glassware/crystal-glass.jpg" alt="Glassware"><div><h3>Glassware</h3><span>Explore collection →</span></div></a>
+          <a class="category-card" href="products.html?category=cups"><img src="images/cups/cup-set.jpg" alt="Cups"><div><h3>Cups &amp; Mugs</h3><span>Explore collection →</span></div></a>
+          <a class="category-card" href="products.html?category=bowls"><img src="images/bowls/serving-bowl.jpg" alt="Bowls"><div><h3>Bowls</h3><span>Explore collection →</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="container promise-grid">
+        <div><strong>01</strong><h3>Timeless Design</h3><p>Elegant shapes created to complement every dining style.</p></div>
+        <div><strong>02</strong><h3>Quality Materials</h3><p>Durable finishes selected for beauty and everyday use.</p></div>
+        <div><strong>03</strong><h3>Made to Gather</h3><p>From quiet breakfasts to celebrations with family.</p></div>
+      </div>
+    </section>
+
+    <section class="featured section">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">Best sellers</p><h2>Popular this season</h2></div></div>
+        <div class="product-grid" data-featured></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><img class="footer-logo" src="images/Dine-Decore-Melamine-Glassware-Ahmedabad.jpg" alt="Dine Decore Melamine and Glassware"><p>Thoughtful tableware for warm, beautiful gatherings.</p></div>
+      <div><h4>Explore</h4><a href="products.html">Collections</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a></div>
+      <div><h4>Contact</h4><p>+91 7990372735</p><p>dinedecore@gmail.com</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 DineDecore. All rights reserved.</span></div>
+  </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
